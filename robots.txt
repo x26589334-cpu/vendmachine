@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://vendmachine.co.kr/sitemap.xml
 Sitemap: https://vendmachine.co.kr/sitemap-areas.xml
+#DaumWebMasterTool:9a61217572ce42960fe0934aca81e190470c3fce3c134de3a5dfb3471fc739ce:NL+/hHI9BCi+CkEzk7qTug==
